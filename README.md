@@ -13,7 +13,7 @@ Shared: comparison table, decision guide, AI-evaluation example, summary. See th
 
 ## Links
 
-- GitHub repository: https://github.com/vistula-team-project-72593/presentation-sql-vs-nosql
+- GitHub repository: https://github.com/vistula-team-project-72121/presentation-sql-vs-nosql
 - YouTube recording: https://youtu.be/H7uuYQIwzoQ *(unlisted)*
 - PowerPoint: [presentation.pptx](presentation.pptx)
 
