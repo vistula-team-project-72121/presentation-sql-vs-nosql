@@ -7,7 +7,7 @@ Course: Team Project – IT · Track: basic (40 minutes) · Topic ID: **B09 – 
 | Student ID | Name | GitHub | Contribution |
 |---|---|---|---|
 | **72593** | Lazariev Danyil | vistula-team-project-72593 | Introduction, running example, relational model, SQL (CRUD, JOIN, normalization, transactions/ACID), SQL strengths and limits, recording |
-| **72121** | Kiril Chepel | `GITHUB_USERNAME_KIRIL` | NoSQL families, document model, MongoDB CRUD, embedding vs referencing, aggregation, BASE/CAP, scaling, mistakes |
+| **72121** | Kiril Chepel | vistula-team-project-72121 | NoSQL families, document model, MongoDB CRUD, embedding vs referencing, aggregation, BASE/CAP, scaling, mistakes |
 
 Shared: comparison table, decision guide, AI-evaluation example, summary. See the Git history for individual commits.
 
